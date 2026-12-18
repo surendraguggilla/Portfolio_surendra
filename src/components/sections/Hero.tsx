@@ -196,8 +196,6 @@ export default function Hero({ onOpenTerminal }: HeroProps) {
                 <a
                   href={personal.social.resumeUrl}
                   download="Surendra_Guggilla_Resume.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
                   className="btn btn-outline"
                   data-cursor-label="DOWNLOAD"
                 >

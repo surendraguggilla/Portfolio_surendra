@@ -159,7 +159,6 @@ LINKEDIN: ${personal.social.linkedin}` });
           const a = document.createElement('a');
           a.href = personal.social.resumeUrl;
           a.download = 'Surendra_Guggilla_Resume.pdf';
-          a.target = '_blank';
           document.body.appendChild(a);
           a.click();
           document.body.removeChild(a);
