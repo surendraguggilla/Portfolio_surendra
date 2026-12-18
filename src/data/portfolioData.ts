@@ -42,7 +42,7 @@ export const PORTFOLIO_DATA = {
       email: "surendragugilla143@gmail.com",
       github: "https://github.com/surendraguggilla",
       linkedin: "https://www.linkedin.com/in/surendra-guggilla",
-      resumeUrl: "/resume/Surendra_Guggilla_Resume.pdf", // UPDATE: Set to "/resume/Surendra_Guggilla_Resume.pdf" when ready
+      resumeUrl: "/resume/Surendra_Guggilla_resume.pdf", // UPDATE: Set to "/resume/Surendra_Guggilla_resume.pdf" when ready
     },
     interests: [
       "Software Development & System Design",
